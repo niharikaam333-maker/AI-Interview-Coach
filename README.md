@@ -16,7 +16,8 @@ AI Interview Coach is a web-based interview preparation platform designed to hel
 - Web technologies used in the project
 
 ## Project Demo
-[View my website](https://canva.link/zzmhxuu3tqds9hr)
+
+[View my website](https://niharikaam333-maker.github.io/AI-Interview-Coach/)
 
 ## Project Status
 Academic working prototype developed as a career preparation project.
